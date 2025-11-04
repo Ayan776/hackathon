@@ -1,0 +1,184 @@
+.main_name {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 30px;
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar_spacing {
+
+    height: 50px;
+    padding: 30px;
+
+}
+
+.navbar_UI {
+    background-color: #0d4f7e;
+}
+
+.navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-nav-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.links_n {
+    color: white;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.links_n:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+.login_btn {
+    padding: 5px 20px;
+    background-color: #0d4f7e;
+    border: 2px solid white;
+    color: white;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500px;
+    font-style: normal;
+    font-size: 17px;
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.login_btn a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.signup_btn a {
+    text-decoration: none;
+    color: #0A3D62;
+}
+
+.signup_btn {
+    padding: 5px 20px;
+    background-color: #fff;
+    border: 2px solid white;
+    color: #0A3D62;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500px;
+    font-style: normal;
+    font-size: 17px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.login_btn a:hover {
+    color: #0A3D62;
+}
+
+.signup_btn a:hover {
+    color: #fff;
+}
+
+.login_btn:hover {
+    color: #0d4f7e;
+    background-color: #fff;
+    border: 2px solid white;
+}
+
+.signup_btn:hover {
+    border: 2px solid white;
+    background-color: #0d4f7e;
+    color: white;
+}
+
+.appointment-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px 25px;
+    margin: 15px 0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-left: 5px solid #0d4f7e;
+}
+
+.appointment-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.appointment-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+h3 {
+    font-size: 20px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+}
+
+.appointment-info p {
+    font-size: 14px;
+    color: #333;
+    margin: 2px 0;
+}
+
+.appointment-info strong {
+    color: #0d4f7e;
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #e60000;
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 768px) {
+    .appointment-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .delete-btn {
+        align-self: flex-end;
+    }
+}
+#greet_user {
+  font-weight: 600;
+  font-family: "kanit";
+  font-size: 16px;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 25px;
+  margin-left: 10px;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}

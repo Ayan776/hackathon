@@ -1,0 +1,256 @@
+.main_name {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 30px;
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar_spacing {
+
+    height: 50px;
+    padding: 30px;
+
+}
+
+.navbar_UI {
+    background-color: #0d4f7e;
+}
+
+.navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-nav-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.links_n {
+    color: white;
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    font-style: normal;
+}
+
+.links_n:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+.login_btn {
+    padding: 5px 20px;
+    background-color: #0d4f7e;
+    border: 2px solid white;
+    color: white;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500px;
+    font-style: normal;
+    font-size: 17px;
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+.login_btn a{
+    text-decoration: none;
+    color: #fff;
+}
+.signup_btn a{
+    text-decoration: none;
+        color: #0A3D62;
+}
+.signup_btn {
+    padding: 5px 20px;
+    background-color: #fff;
+    border: 2px solid white;
+    color: #0A3D62;
+    font-family: "Kanit", sans-serif;
+    font-weight: 500px;
+    font-style: normal;
+    font-size: 17px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+.login_btn a:hover{
+        color: #0A3D62;
+}
+.signup_btn a:hover{
+    color: #fff;
+}
+
+.login_btn:hover{
+    color: #0d4f7e;
+    background-color: #fff;
+    border: 2px solid white;
+}
+
+.signup_btn:hover {
+    border: 2px solid white;
+    background-color: #0d4f7e;
+    color: white;
+}
+
+/* ---------- Booking Page Container ---------- */
+.booking-page-wrapper {
+    background-color: #eaf4ff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    padding: 20px;
+}
+
+.booking-page-container {
+    display: flex;
+    gap: 40px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 1000px;
+    width: 100%;
+    flex-wrap: wrap;
+    margin: 50px auto; /* ensures centering */
+}
+
+
+/* ---------- Doctor Card Styles ---------- */
+#doc_card_container a {
+    text-decoration: none;
+}
+#doc_card_container {
+    flex: 1 1 300px;
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.doctor-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.doctor-img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #0d4f7e;
+}
+
+.doctor-info h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #0d4f7e;
+    font-weight: 500;
+}
+
+.doctor-info p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.doctor-info strong {
+    color: #0d4f7e;
+}
+
+/* ---------- Appointment Form Styles ---------- */
+#appointmentForm {
+    flex: 1 1 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#appointmentForm label {
+    font-weight: 500;
+    color: #0d4f7e;
+}
+
+#appointmentForm input,
+#appointmentForm select {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-family: "Kanit", sans-serif;
+    font-size: 14px;
+}
+
+#appointmentForm button {
+    padding: 12px 20px;
+    border-radius: 20px;
+    border: none;
+    background-color: #0d4f7e;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#appointmentForm button:hover {
+    background-color: #083a5a;
+}
+#greet_user {
+  font-weight: 600;
+  font-family: "kanit";
+  font-size: 16px;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 25px;
+  margin-left: 10px;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+}
+
+/* ---------- Toast Notification ---------- */
+#toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #2ecc71;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-weight: 500;
+    display: none;
+    z-index: 1000;
+}
+
+#toast.show {
+    display: block;
+    animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@keyframes fadein {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes fadeout {
+    from {opacity: 1;}
+    to {opacity: 0;}
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 900px) {
+    .booking-page-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    #doc_card_container,
+    #appointmentForm {
+        width: 90%;
+    }
+}

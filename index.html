@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=BBH+Sans+Bogle&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Medilogue</title>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar_UI">
+        <div class="container-fluid navbar_spacing d-flex justify-content-between align-items-center">
+            <a class="main_name" href="#">Medilogue</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav navbar-nav-center me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link links_n" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link links_n" href="#" id="bookApp">Book Appointment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link links_n" href="#" id="VMA">My Appointments</a>
+                    </li>
+                </ul>
+
+                <div class="position-absolute end-0 pe-5 d-flex gap-2">
+                    <span id="greet_user"></span>
+                    <a href="login.html"><button class="login_btn" id="login">Login</button></a>
+                    <a href="signup.html"><button class="signup_btn" id="signup">Sign Up</button></a>
+                    <button class="login_btn" id="logout">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--HERO SECTION-->
+    <section class="hero">
+        <div class="main_container">
+            <div class="text_container">
+                <h1 class="hero_heading">Your Health, Just One Click Away</h1>
+                <p class="hero_sub_text">At Medilogue, we believe healthcare should be effortless and accessible. <br>
+                    Book your appointments with trusted professionals, manage your medical visits, <br>
+                    and keep track of your health records — all from brone secure and easy-to-use <br> platform.
+                    No waiting lines, no confusion — just seamless care at your fingertips.</p>
+                <button class="hero_button_UI" id="bookApp">Book Appointment</button>
+                <button class="hero_button_UI_two" id="VMA">View My Appointments</button>
+            </div>
+            <div class="img_container"><img src="/images/hero_img.PNG" alt=""></div>
+        </div>
+    </section>
+
+    <!--CARDS SECTION-->
+    <section class="cards">
+        <a href="#" onclick="getSession()">
+            <div class="main_card_section">
+                <div class="card" style="width: 18rem;">
+                    <img src="/images/card_1.PNG" class="card-img-top card_img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title card_heading">Book Your Appointment</h5>
+                        <p class="card-text card_subtext">Connect instantly with certified doctors for your medical
+                            needs.
+                            Choose your preferred specialist and available time slot.</p>
+                    </div>
+                </div>
+        </a>
+
+        <a href="#" onclick="getSession()">
+            <div class="card" style="width: 18rem;">
+                <img src="/images/card_2.PNG" class="card-img-top card_img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title card_heading">Manage Your Schedule</h5>
+                    <p class="card-text card_subtext">Keep track of all your upcoming and past appointments easily.
+                        Update or cancel your bookings anytime without hassle.</p>
+                </div>
+            </div>
+        </a>
+
+        <div class="card" style="width: 18rem;">
+            <img src="/images/card_3.PNG" class="card-img-top card_img" alt="...">
+            <div class="card-body">
+                <h5 class="card-title card_heading">Meet Our Experts</h5>
+                <p class="card-text card_subtext">Explore profiles of our experienced medical professionals.
+                    Learn about their specialties.</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!--BREATHING SECTION-->
+    <section class="breathing-space">
+        <div class="bs">
+            <h1>Our Promise To You</h1>
+            <p>We believe healthcare should be simple, transparent, and accessible.
+                With Medilogue, booking appointments is fast, reliable, and stress-free.
+                Our mission is to connect you with care that truly listens.
+                Every doctor on our platform is verified for expertise and experience.
+                We keep your data secure with trusted, privacy-first technology.
+                Medilogue brings efficiency and empathy together — every single visit.</p>
+        </div>
+    </section>
+    <!--REVIEW SLIDER-->
+    <section class="reviews-section">
+        <div class="owl-carousel" id="reviews-carousel">
+        </div>
+    </section>
+
+    <!--FOOTER-->
+    <section class="footer-section">
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>MEDILOGUE</h3>
+                    <p>Your trusted healthcare partner, always by your side.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Why Choose Us</h5>
+                    <ul>
+                        <li>Experienced Doctors</li>
+                        <li>Fast & Reliable Appointments</li>
+                        <li>Affordable Healthcare</li>
+                        <li>24/7 Patient Support</li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h5>Contact Us</h5>
+                    <p>Email: support@medilogue.com</p>
+                    <p>Phone: +92 300 1234567</p>
+                    <p>Address: 123 Health Street, City, Pakistan</p>
+                </div>
+
+                <div class="footer-services">
+                    <h5>Departments</h5>
+                    <ul>
+                        <li>General Medicine</li>
+                        <li>Pediatrics</li>
+                        <li>Cardiology</li>
+                        <li>Orthopedics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 MEDILOGUE. All rights reserved.</p>
+            </div>
+        </footer>
+    </section>
+    <div id="toast" class="toast"></div>
+
+    <!-- <div id="toast" class="toast"></div> -->
+
+    <!-- <script>
+  const toast = document.getElementById("toast");
+
+  function showToast(msg, type = "success") {
+    if (!toast) {
+      console.error("Toast element not found");
+      return;
+    }
+
+    toast.innerText = msg;
+    toast.style.backgroundColor = type === "error" ? "#e74c3c" : "#2ecc71";
+    toast.classList.add("show");
+
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 3000);
+  }
+
+  // test if working
+  document.addEventListener("DOMContentLoaded", () => {
+    showToast("Toast is working 🔥", "success");
+  });
+</script> -->
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
